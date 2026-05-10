@@ -1,8 +1,9 @@
 ---
 title: "Hotcache"
+aliases: ["Hotcache"]
 type: overview
 tags: [session-context, cache]
-updated: 2026-05-04
+updated: 2026-05-10
 ---
 
 # Hotcache
@@ -22,37 +23,34 @@ _Compact session state. Read this before browsing other wiki files. Max 500 word
 | Metric | Value |
 |--------|-------|
 | Sources ingested | 1 |
-| Total pages | 10 |
+| Total pages | 11 |
 | Last ingest | 2026-05-04 (YOLOv1) |
+| Last update | 2026-05-10 (wikilink fix + NMS stub) |
 | Analyses filed | 0 |
 
-**Pages:** wiki/sources/yolov1.md, wiki/concepts/object-detection.md, wiki/concepts/single-stage-detection.md, wiki/concepts/bounding-box-regression.md, wiki/entities/yolo.md, wiki/entities/joseph-redmon.md, wiki/entities/darknet.md, wiki/overview.md, wiki/index.md, wiki/log.md
+**Pages:** wiki/sources/yolov1.md, wiki/concepts/object-detection.md, wiki/concepts/single-stage-detection.md, wiki/concepts/bounding-box-regression.md, wiki/concepts/non-maximum-suppression.md, wiki/entities/yolo.md, wiki/entities/joseph-redmon.md, wiki/entities/darknet.md, wiki/overview.md, wiki/index.md, wiki/log.md
 
 ---
 
-## Last Session Summary (2026-05-04)
+## Last Session Summary (2026-05-10)
 
-1. Wiki initialized with CLAUDE.md schema and scaffold files.
-2. raw/yolov1.md created (PDF→markdown conversion of Redmon et al. 2016).
-3. YOLOv1 ingested as foundational CV source. Emphasis requested on: **math behind speed-accuracy curve** and **architectural design choices**.
-4. Domain refined from generic "AI × FHE" to "Zero-Trust Face Detection."
-5. All 10 wiki pages written.
+1. Diagnosed broken wikilinks: Obsidian resolves `[[X]]` against filenames + `aliases:` frontmatter, not against the `title:` field. Kebab-case filenames + Title Case link text meant nothing resolved.
+2. Added `aliases:` to all 8 existing content pages.
+3. Stubbed `wiki/concepts/non-maximum-suppression.md` (was referenced from object-detection.md but missing).
+4. Amended CLAUDE.md: Page Format now requires `aliases:`; new "Wikilink Resolution" subsection explains why; Lint workflow now checks for missing aliases / unresolved links.
 
-**Key decisions made:**
-- NMS delegates to client post-decryption (server returns full encrypted candidate tensor; client decrypts → threshold → NMS). Does not leak intermediate activations.
-- C=1 (face-only) shrinks YOLO output tensor: 7×7×30 → 7×7×12. Reduces FHE ciphertext cost.
-- Leaky ReLU flagged as FHE-hostile (piecewise linear, not polynomial). Polynomial approximation required — degree and accuracy impact TBD.
-- Max pooling → replace with average pooling for FHE compatibility (small accuracy loss, documented).
+**Key decisions made:** None affecting domain content. Schema-only change.
 
 ---
 
 ## Open Questions (unsourced — need future ingests)
 
-1. What polynomial degree for Leaky ReLU approximation preserves YOLO detection accuracy?
-2. What is the end-to-end FHE latency for a CKKS-based YOLO-v1 forward pass? (milliseconds? seconds?)
-3. Does batch normalization (present in YOLOv2+) fold cleanly into CKKS, or introduce depth overhead?
-4. YOLO-Face (2021): what face-specific architectural changes improve small-face recall — do they affect FHE compatibility?
-5. Multiplicative depth budget: what is the minimum depth needed for a useful YOLO approximation?
+1. What polynomial degree for Leaky ReLU approximation preserves YOLO detection accuracy? (surfaced by [[YOLOv1: You Only Look Once]])
+2. End-to-end FHE latency for a CKKS-based YOLO-v1 forward pass? (surfaced by [[YOLO]])
+3. Does batch normalization (YOLOv2+) fold cleanly into CKKS, or introduce depth overhead? (surfaced by [[YOLO]])
+4. YOLO-Face (2021): face-specific architectural changes — do they affect FHE compatibility? (surfaced by [[Single-Stage Detection]])
+5. Multiplicative depth budget: minimum depth needed for a useful YOLO approximation? (surfaced by [[YOLOv1: You Only Look Once]])
+6. Does client-side NMS leak the *number* of detections, even without coordinates? (surfaced by [[Non-Maximum Suppression]])
 
 ---
 

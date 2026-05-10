@@ -1,9 +1,10 @@
 ---
 title: "Object Detection"
+aliases: ["Object Detection"]
 type: concept
 tags: [computer-vision, detection, foundational-cv]
 sources: [yolov1.pdf]
-updated: 2026-05-04
+updated: 2026-05-10
 ---
 
 # Object Detection
@@ -23,7 +24,7 @@ where:
 - **c<sub>k</sub>** ∈ {1, …, C} — class label
 - **s<sub>k</sub>** ∈ [0, 1] — confidence score
 
-The number of predictions N is not fixed — it is determined by the model at inference time (typically via post-processing such as [[Non-Maximum Suppression]]).
+The number of predictions N is not fixed — it is determined by the model at inference time (typically via post-processing such as [[non-maximum-suppression|Non-Maximum Suppression]]).
 
 ---
 
@@ -41,8 +42,8 @@ Examples: R-CNN, Fast R-CNN, Faster R-CNN.
 
 Predict all boxes and classes in one forward pass on a fixed grid.
 
-Examples: [[YOLO]], SSD, RetinaNet.  
-**Characteristic:** Faster inference, fixed-size computation graph. The FHE-preferred paradigm. See [[Single-Stage Detection]].
+Examples: [[yolo|YOLO]], SSD, RetinaNet.  
+**Characteristic:** Faster inference, fixed-size computation graph. The FHE-preferred paradigm. See [[single-stage-detection|Single-Stage Detection]].
 
 ---
 
@@ -68,10 +69,10 @@ Face detection is a special case of object detection with C=1 (face class). This
 - Simplifies the loss function
 - Potentially improves FHE performance (fewer operations)
 
-The key constraint for FHE: the detection pipeline must be a **fixed, non-branching computation graph**. Two-stage detectors are ruled out. [[Single-Stage Detection]] and specifically [[YOLO]] are the primary candidates.
+The key constraint for FHE: the detection pipeline must be a **fixed, non-branching computation graph**. Two-stage detectors are ruled out. [[single-stage-detection|Single-Stage Detection]] and specifically [[yolo|YOLO]] are the primary candidates.
 
 ---
 
 ## See Also
 
-[[Single-Stage Detection]] · [[Bounding Box Regression]] · [[YOLO]]
+[[single-stage-detection|Single-Stage Detection]] · [[bounding-box-regression|Bounding Box Regression]] · [[yolo|YOLO]]

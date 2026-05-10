@@ -1,9 +1,10 @@
 ---
 title: "Bounding Box Regression"
+aliases: ["Bounding Box Regression"]
 type: concept
 tags: [object-detection, regression, localization, fhe-relevant]
 sources: [yolov1.pdf]
-updated: 2026-05-04
+updated: 2026-05-10
 ---
 
 # Bounding Box Regression
@@ -98,4 +99,4 @@ The regression output (the tensor) is continuous and structured — ideal for FH
 
 ## See Also
 
-[[Object Detection]] · [[Single-Stage Detection]] · [[YOLO]]
+[[object-detection|Object Detection]] · [[single-stage-detection|Single-Stage Detection]] · [[yolo|YOLO]]

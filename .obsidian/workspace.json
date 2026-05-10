@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "82fda8eb055c3ed2",
+        "id": "97094034fc7d4a39",
         "type": "tabs",
         "children": [
           {
-            "id": "ffd9a63efc7f5b9b",
+            "id": "284b9c9062d0a15d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "wiki/concepts/bounding-box-regression.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "bounding-box-regression"
             }
           }
         ]
@@ -90,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "wiki/concepts/single-stage-detection.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for single-stage-detection"
             }
           },
           {
@@ -108,11 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "wiki/concepts/single-stage-detection.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from single-stage-detection"
             }
           },
           {
@@ -150,20 +156,21 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "wiki/concepts/bounding-box-regression.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of bounding-box-regression"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -177,27 +184,33 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ffd9a63efc7f5b9b",
+  "active": "284b9c9062d0a15d",
   "lastOpenFiles": [
-    "wiki/sources/yolov1.md",
-    "wiki/sources",
-    "wiki/overview.md",
-    "wiki/log.md",
-    "wiki/index.md",
-    "wiki/hotcache.md",
-    "wiki/entities/yolo.md",
-    "wiki/entities/joseph-redmon.md",
-    "wiki/entities/darknet.md",
-    "wiki/entities",
-    "wiki/concepts/single-stage-detection.md",
     "wiki/concepts/object-detection.md",
+    "wiki/entities/darknet.md",
+    "wiki/entities/joseph-redmon.md",
     "wiki/concepts/bounding-box-regression.md",
-    "wiki/concepts",
-    "raw/yolov1.pdf",
+    "wiki/concepts/non-maximum-suppression.md",
+    "wiki/concepts/single-stage-detection.md",
+    "Bounding Box Regression.md",
+    "wiki/index.md",
+    "wiki/entities/yolo.md",
+    "wiki/sources/yolov1.md",
+    "Non-Maximum Suppression.md",
+    "Untitled.canvas",
+    "Single-Stage Detection.md",
+    "Object Detection.md",
     "raw/yolov1.md",
-    "Welcome.md",
+    "raw/yolov1.pdf",
+    "wiki/log.md",
+    "wiki/hotcache.md",
     "CLAUDE.md",
     "README.md",
+    "Welcome.md",
+    "wiki/overview.md",
+    "wiki/sources",
+    "wiki/entities",
+    "wiki/concepts",
     "wiki/analyses",
     "wiki",
     "raw/assets",

@@ -1,9 +1,10 @@
 ---
 title: "Single-Stage Detection"
+aliases: ["Single-Stage Detection"]
 type: concept
 tags: [object-detection, architecture, real-time, fhe-relevant]
 sources: [yolov1.pdf]
-updated: 2026-05-04
+updated: 2026-05-10
 ---
 
 # Single-Stage Detection
@@ -72,7 +73,7 @@ For FHE, a secondary tradeoff emerges: **multiplicative depth** (number of seque
 
 | Detector | Year | Innovation |
 |----------|------|-----------|
-| [[YOLO]] v1 | 2016 | First single-stage real-time detector; grid-based regression |
+| [[yolo|YOLO]] v1 | 2016 | First single-stage real-time detector; grid-based regression |
 | SSD | 2016 | Multi-scale feature maps; anchor boxes at multiple layers |
 | YOLOv2 | 2017 | Anchor boxes; batch norm; higher resolution |
 | YOLOv3 | 2018 | Multi-scale predictions; Darknet-53 backbone |
@@ -83,4 +84,4 @@ For FHE, a secondary tradeoff emerges: **multiplicative depth** (number of seque
 
 ## See Also
 
-[[Object Detection]] · [[Bounding Box Regression]] · [[YOLO]]
+[[object-detection|Object Detection]] · [[bounding-box-regression|Bounding Box Regression]] · [[yolo|YOLO]]
