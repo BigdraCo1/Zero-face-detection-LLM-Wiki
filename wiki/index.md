@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Last updated: 2026-05-04 | Sources: 1 | Pages: 10_
+_Last updated: 2026-05-10 | Sources: 1 | Pages: 11_
 
 ## Sources
 
@@ -15,14 +15,15 @@ _Last updated: 2026-05-04 | Sources: 1 | Pages: 10_
 | [[Object Detection]] | Task definition, evaluation metrics (mAP, IOU), paradigm comparison; FHE relevance |
 | [[Single-Stage Detection]] | Fixed-graph one-pass detection; why it is the FHE-preferred paradigm vs two-stage |
 | [[Bounding Box Regression]] | Direct regression formulation; box parameterization; loss design (√w,h, λ weighting) |
+| [[Non-Maximum Suppression]] | Post-processing to deduplicate overlapping detections; FHE-hostile, delegated to client (stub) |
 
 ## Entities
 
-| Page | Type | Summary |
-|------|------|---------|
-| [[YOLO]] | project/system | YOLO detector family; v1 architecture, FHE adaptation analysis, version history |
-| [[Joseph Redmon]] | person | Lead YOLO author; creator of Darknet; left field after v3 citing dual-use concerns |
-| [[Darknet]] | system | C-based neural network framework; original YOLO training environment |
+| Page                             | Type           | Summary                                                                            |
+| -------------------------------- | -------------- | ---------------------------------------------------------------------------------- |
+| [[YOLO]]                         | project/system | YOLO detector family; v1 architecture, FHE adaptation analysis, version history    |
+| [[joseph-redmon\|Joseph Redmon]] | person         | Lead YOLO author; creator of Darknet; left field after v3 citing dual-use concerns |
+| [[Darknet]]                      | system         | C-based neural network framework; original YOLO training environment               |
 
 ## Analyses
 

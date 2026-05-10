@@ -1,14 +1,15 @@
 ---
 title: "Joseph Redmon"
+aliases: ["Joseph Redmon"]
 type: entity
 tags: [researcher, computer-vision, yolo]
 sources: [yolov1.pdf]
-updated: 2026-05-04
+updated: 2026-05-10
 ---
 
 # Joseph Redmon
 
-Computer vision researcher; lead author and creator of the [[YOLO]] family of object detectors.
+Computer vision researcher; lead author and creator of the [[yolo|YOLO]] family of object detectors.
 
 **Affiliation (at time of YOLOv1):** University of Washington  
 **Collaborators:** Santosh Divvala (UW / Allen Institute for AI), Ross Girshick (Facebook AI Research), Ali Farhadi (UW / Allen Institute for AI)  
@@ -29,4 +30,4 @@ Computer vision researcher; lead author and creator of the [[YOLO]] family of ob
 
 ## See Also
 
-[[YOLO]] · [[Darknet]]
+[[yolo|YOLO]] · [[darknet|Darknet]]

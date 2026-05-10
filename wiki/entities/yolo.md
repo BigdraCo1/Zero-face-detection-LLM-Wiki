@@ -1,9 +1,10 @@
 ---
 title: "YOLO"
+aliases: ["YOLO", "You Only Look Once"]
 type: entity
 tags: [detector, single-stage, real-time, foundational-cv, fhe-candidate]
 sources: [yolov1.pdf]
-updated: 2026-05-04
+updated: 2026-05-10
 ---
 
 # YOLO (You Only Look Once)
@@ -11,8 +12,8 @@ updated: 2026-05-04
 A family of single-stage, real-time object detectors that reformulate detection as a regression problem. The primary FHE adaptation candidate for zero-trust face detection due to its fixed-graph, single-pass architecture.
 
 **Original paper:** Redmon et al., 2016 (arXiv:1506.02640)  
-**Lead author:** [[Joseph Redmon]]  
-**Framework:** [[Darknet]]  
+**Lead author:** [[joseph-redmon|Joseph Redmon]]  
+**Framework:** [[darknet|Darknet]]  
 **Project page:** http://pjreddie.com/yolo/
 
 ---
@@ -70,4 +71,4 @@ YOLO v1 is the best-studied baseline for FHE adaptation:
 
 ## See Also
 
-[[YOLOv1]] (source) · [[Joseph Redmon]] · [[Single-Stage Detection]] · [[Object Detection]] · [[Bounding Box Regression]]
+[[yolov1|YOLOv1]] (source) · [[joseph-redmon|Joseph Redmon]] · [[single-stage-detection|Single-Stage Detection]] · [[object-detection|Object Detection]] · [[bounding-box-regression|Bounding Box Regression]]

@@ -1,9 +1,10 @@
 ---
 title: "YOLOv1: You Only Look Once"
+aliases: ["YOLOv1", "YOLOv1: You Only Look Once"]
 type: source
 tags: [object-detection, single-stage, real-time, cnn, foundational-cv]
 sources: [yolov1.pdf]
-updated: 2026-05-04
+updated: 2026-05-10
 ---
 
 # YOLOv1: You Only Look Once
@@ -175,11 +176,11 @@ GoogLeNet (which inspired YOLO's architecture) uses inception modules — parall
 
 ## Key Entities
 
-[[YOLO]] · [[Joseph Redmon]] · [[Darknet]]
+[[yolo|YOLO]] · [[joseph-redmon|Joseph Redmon]] · [[darknet|Darknet]]
 
 ## Key Concepts
 
-[[Object Detection]] · [[Single-Stage Detection]] · [[Bounding Box Regression]]
+[[object-detection|Object Detection]] · [[single-stage-detection|Single-Stage Detection]] · [[bounding-box-regression|Bounding Box Regression]]
 
 ---
 

@@ -5,6 +5,14 @@ _Parse: `grep "^## \[" wiki/log.md | head -10`_
 
 ---
 
+## [2026-05-10] update | Wikilink resolution fix + NMS stub
+
+**Operation:** update
+**Files touched:** wiki/concepts/object-detection.md, wiki/concepts/single-stage-detection.md, wiki/concepts/bounding-box-regression.md, wiki/concepts/non-maximum-suppression.md (new), wiki/entities/yolo.md, wiki/entities/joseph-redmon.md, wiki/entities/darknet.md, wiki/sources/yolov1.md, wiki/overview.md, wiki/index.md, wiki/hotcache.md, CLAUDE.md
+**Summary:** Added `aliases:` frontmatter to all 8 content pages so Obsidian wikilinks (Title Case) resolve to kebab-case filenames. Stubbed [[Non-Maximum Suppression]] (previously referenced but missing). Amended CLAUDE.md schema: Page Format requires `aliases:`; new "Wikilink Resolution" subsection; Lint workflow now checks for missing aliases.
+
+---
+
 ## [2026-05-04] update | Hotcache introduced
 
 **Operation:** update  

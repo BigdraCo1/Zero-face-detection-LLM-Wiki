@@ -53,6 +53,7 @@ Every wiki page uses this frontmatter:
 ```yaml
 ---
 title: "Page Title"
+aliases: ["Page Title", "Alternate Name"]   # required; see Wikilink Resolution below
 type: concept | entity | source | analysis | overview
 tags: [tag1, tag2]
 sources: [source-filename.md]   # raw/ files this page draws from
@@ -61,6 +62,15 @@ updated: YYYY-MM-DD
 ```
 
 After frontmatter: write the page content in clean markdown. Use `##` for sections. Use `[[WikiLinks]]` for cross-references to other wiki pages (Obsidian wikilink format). Always link to the most specific relevant page.
+
+### Wikilink Resolution (Obsidian)
+
+Obsidian resolves `[[WikiLinks]]` against **filenames first, then frontmatter `aliases`** — *not* against the `title:` field. Because this wiki uses kebab-case filenames (e.g. `object-detection.md`) but Title Case in link text (e.g. `[[Object Detection]]`), every page **must** declare its display title (and any common variants) in `aliases:` for links to resolve.
+
+**Rules:**
+- Every new page: include the page's `title` value as the first entry in `aliases:`.
+- Add additional aliases for shorter or alternate forms readers will reasonably link to (e.g. `["YOLOv1", "YOLOv1: You Only Look Once"]`, `["Non-Maximum Suppression", "NMS"]`).
+- When you rename a page or change its title, update both the filename and every alias that refers to it.
 
 ---
 
@@ -135,6 +145,7 @@ Triggered when the human says "lint the wiki" or similar.
 - Orphan pages (no inbound `[[WikiLinks]]` from other pages)
 - Important concepts mentioned in pages but lacking their own concept page
 - Missing cross-references (entities or concepts referred to by name but not linked)
+- Pages missing `aliases:` frontmatter, or wikilinks that point to neither a filename nor a declared alias (broken links — Obsidian renders these as unresolved)
 - Data gaps that a web search could fill
 
 **Output:** a numbered checklist. Mark each item as `[ ] fix needed` or `[x] OK`. Offer to fix each issue.
@@ -164,7 +175,8 @@ Triggered automatically at the **end of any session** that modifies wiki files, 
 
 ## Cross-Referencing Rules
 
-- Always use `[[PageTitle]]` format for wikilinks. Use the page's `title` frontmatter field.
+- Always use `[[filename|Display Name]]` format for wikilinks — e.g. `[[object-detection|Object Detection]]`. This is the canonical form: `filename` is the kebab-case file stem (no `.md`), `Display Name` is the human-readable title. Never use bare `[[Display Name]]` links; they only resolve if Obsidian matches by alias, which is fragile.
+- When you create or rename a page, ensure its `aliases:` array contains every form by which other pages link to it.
 - When updating an existing page, scan the new content for references to known entities and concepts and add links.
 - The overview page should link to every major concept and entity page.
 - Source pages should link to every entity and concept they reference.

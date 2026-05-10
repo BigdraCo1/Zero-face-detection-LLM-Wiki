@@ -1,9 +1,10 @@
 ---
 title: "Overview: Zero-Trust Face Detection via FHE × AI"
+aliases: ["Overview", "Overview: Zero-Trust Face Detection via FHE × AI"]
 type: overview
 tags: [fhe, face-detection, yolo, zero-trust, privacy, overview]
 sources: []
-updated: 2026-05-04
+updated: 2026-05-10
 ---
 
 # Overview: Zero-Trust Face Detection via FHE × AI
@@ -84,7 +85,7 @@ _Updated during ingest and lint passes._
 
 | Category | Sources Ingested |
 |----------|-----------------|
-| Foundational CV | [[YOLOv1]] |
+| Foundational CV | [[yolov1|YOLOv1]] |
 | FHE Schemes | _(none yet)_ |
 | FHE-ML | _(none yet)_ |
 | Zero-Trust Systems | _(none yet)_ |
@@ -93,8 +94,8 @@ _Updated during ingest and lint passes._
 
 ## Major Concepts
 
-[[Object Detection]] · [[Single-Stage Detection]] · [[Bounding Box Regression]]
+[[object-detection|Object Detection]] · [[single-stage-detection|Single-Stage Detection]] · [[bounding-box-regression|Bounding Box Regression]] · [[non-maximum-suppression|Non-Maximum Suppression]]
 
 ## Major Entities
 
-[[YOLO]] · [[Joseph Redmon]]
+[[yolo|YOLO]] · [[joseph-redmon|Joseph Redmon]]
